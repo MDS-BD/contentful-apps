@@ -18,7 +18,7 @@
     "@contentful/f36-tokens": "^4.0.5",
     "@emotion/css": "^11.13.0",
     "@vitejs/plugin-react": "^4.3.1",
-    "@vitest/coverage-v8": "^2.1.9",
+    "@vitest/coverage-v8": "^5.1.2",
     "lodash.get": "4.4.2",
     "lodash.intersection": "4.4.0",
     "prop-types": "15.8.1",
